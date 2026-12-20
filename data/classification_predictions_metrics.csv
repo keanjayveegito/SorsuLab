@@ -1,0 +1,11 @@
+﻿Metric,Value
+Algorithm,Logistic Regression
+Target Column,learning_outcome
+Predictor Columns,"study_hours_per_week, attendance_percent, previous_assessment_score"
+Training Records,240
+Testing Records,60
+Removed Rows (Missing Target),0
+Accuracy,0.7166666666666667
+Precision,0.7148148148148149
+Recall,0.7166666666666667
+F1 Score,0.7127860780034693

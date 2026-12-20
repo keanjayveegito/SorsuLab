@@ -1,0 +1,7 @@
+﻿Setting,Selected Value
+numeric_imputation,Median
+categorical_imputation,Most Frequent
+scaling,Standardization
+encoding,One-Hot Encoding
+Number of Clusters,3
+Algorithm,K-Means

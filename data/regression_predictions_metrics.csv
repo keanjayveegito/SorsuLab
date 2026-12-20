@@ -1,0 +1,11 @@
+﻿Metric,Value
+Algorithm,Linear Regression
+Target Column,price_index
+Predictor Columns,"floor_area_sqm, bedrooms, property_age_years, distance_to_city_km"
+Training Records,192
+Testing Records,48
+Removed Rows (Missing Target),0
+MAE,20.252099171714672
+MSE,555.0020446559749
+RMSE,23.558481374145806
+R2,0.9739349014862548

@@ -1,0 +1,2 @@
+﻿Algorithm,Number of Clusters,Total Records,Selected Features,Silhouette Score,Inertia,Removed Missing Rows
+K-Means,3,300,"annual_spend_score, engagement_score, visits_per_month",0.6899400639737169,104.56292903915426,0

@@ -1,0 +1,29 @@
+SorSU DataLab - Sample Dataset Guide
+
+1) regression_sample.csv
+   Purpose: Demonstrate regression.
+   Target: price_index (numeric).
+   Predictors: floor_area_sqm, bedrooms, property_age_years, distance_to_city_km.
+   Expected task: Regression.
+   Notes: Synthetic property-style data. The target is generated from the predictors
+   plus random noise; it is not real market data.
+
+2) classification_sample.csv
+   Purpose: Demonstrate classification.
+   Target: learning_outcome (categorical: Low, Medium, High).
+   Predictors: study_hours_per_week, attendance_percent,
+               previous_assessment_score.
+   Expected task: Classification.
+   Notes: Synthetic educational-style data. It does not represent real students
+   and must not be used to make decisions about actual students.
+
+3) clustering_sample.csv
+   Purpose: Demonstrate clustering.
+   No target column. Do not use record_id as a clustering feature.
+   Suggested features: annual_spend_score, engagement_score, visits_per_month.
+   Expected task: K-Means clustering (try k=3).
+   Notes: Synthetic grouped data. record_id is only an identifier and should be
+   excluded from the selected features.
+
+All files are generated synthetic examples for software testing and demonstration.
+They contain no real personal records.
